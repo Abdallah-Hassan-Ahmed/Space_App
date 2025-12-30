@@ -29,6 +29,7 @@ class Planet {
     required this.gravity,
     required this.surfaceArea,
   });
+
   static List<Planet> planets = [
     Planet(
       name: "Sun",
@@ -48,8 +49,8 @@ class Planet {
 
     Planet(
       name: "Mercury",
-      image: "assets/images/mercury.png",
-      model3D: "assets/models/mercury.glb",
+      image: AppImages.mercury,
+      model3D: AppModels3D.mercury,
       title: "Mercury: The Closest Planet",
       about:
           "Mercury is the closest planet to the Sun and has extreme temperature variations due to its thin atmosphere.",
@@ -64,8 +65,8 @@ class Planet {
 
     Planet(
       name: "Venus",
-      image: "assets/images/venus.png",
-      model3D: "assets/models/venus.glb",
+      image: AppImages.venus,
+      model3D: AppModels3D.venus,
       title: "Venus: Earth's Toxic Twin",
       about:
           "Venus is often called Earth's twin, but its thick atmosphere causes an extreme greenhouse effect.",
@@ -80,8 +81,8 @@ class Planet {
 
     Planet(
       name: "Earth",
-      image: "assets/images/earth.png",
-      model3D: "assets/models/earth.glb",
+      image: AppImages.earth,
+      model3D: AppModels3D.earth,
       title: "Earth: Our Blue Marble",
       about:
           "Earth is the only known planet that supports life, with liquid water and a breathable atmosphere.",
@@ -96,8 +97,8 @@ class Planet {
 
     Planet(
       name: "Mars",
-      image: "assets/images/mars.png",
-      model3D: "assets/models/mars.glb",
+      image: AppImages.mars,
+      model3D: AppModels3D.mars,
       title: "Mars: The Red Planet",
       about:
           "Mars is a cold, rocky planet known for its red color caused by iron oxide.",
@@ -112,8 +113,8 @@ class Planet {
 
     Planet(
       name: "Jupiter",
-      image: "assets/images/jupiter.png",
-      model3D: "assets/models/jupiter.glb",
+      image: AppImages.jupiter,
+      model3D: AppModels3D.jupiter,
       title: "Jupiter: The Gas Giant",
       about:
           "Jupiter is the largest planet in our solar system and has a powerful magnetic field.",
@@ -128,8 +129,8 @@ class Planet {
 
     Planet(
       name: "Saturn",
-      image: "assets/images/saturn.png",
-      model3D: "assets/models/saturn.glb",
+      image: AppImages.saturn,
+      model3D: AppModels3D.saturn,
       title: "Saturn: The Ringed Planet",
       about:
           "Saturn is famous for its beautiful ring system made of ice and rock particles.",
@@ -144,8 +145,8 @@ class Planet {
 
     Planet(
       name: "Uranus",
-      image: "assets/images/uranus.png",
-      model3D: "assets/models/uranus.glb",
+      image: AppImages.uranus,
+      model3D: AppModels3D.uranus,
       title: "Uranus: The Tilted Planet",
       about:
           "Uranus rotates on its side, making its seasons extreme and unusual.",
@@ -160,8 +161,8 @@ class Planet {
 
     Planet(
       name: "Neptune",
-      image: "assets/images/neptune.png",
-      model3D: "assets/models/neptune.glb",
+      image: AppImages.neptune,
+      model3D: AppModels3D.neptune,
       title: "Neptune: The Distant World",
       about:
           "Neptune is the farthest planet from the Sun and has powerful winds.",

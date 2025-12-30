@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:model_viewer_plus/model_viewer_plus.dart';
 import 'package:space_app/models/planet_model.dart';
 import 'package:space_app/widgets/appbar_widget.dart';
 import 'package:space_app/widgets/elevated_button_widget.dart';
@@ -34,10 +35,18 @@ class PlanetView extends StatelessWidget {
 
           const SizedBox(height: 12),
 
-          SizedBox(
-            height: 220,
-            child: Center(child: Image.asset(args.image, fit: BoxFit.contain)),
-          ),
+SizedBox(
+  height: 220,
+  child: ModelViewer(
+    src: args.model3D,
+    alt: 'Planet 3D',
+    autoRotate: true,
+    cameraControls: true,
+    ar: false,
+    backgroundColor: Colors.black,
+  ),
+),
+
 
           const SizedBox(height: 16),
 
